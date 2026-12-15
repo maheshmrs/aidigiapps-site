@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — iCloudStudio</title>
+  <meta name="description" content="Privacy policy for iCloudStudio: no iCloudStudio server, your data stays on your devices and in your own cloud accounts, no trackers.">
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AiDigiApps">
+  <meta property="og:title" content="Privacy Policy — iCloudStudio">
+  <meta property="og:description" content="Privacy policy for iCloudStudio: no iCloudStudio server, your data stays on your devices and in your own cloud accounts, no trackers.">
+  <meta property="og:url" content="https://aidigiapps.com/icloudstudio/privacy.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Privacy Policy — iCloudStudio">
+  <meta name="twitter:description" content="Privacy policy for iCloudStudio: no iCloudStudio server, your data stays on your devices and in your own cloud accounts, no trackers.">
+  <link rel="canonical" href="https://aidigiapps.com/icloudstudio/privacy.html">
+  <link rel="icon" type="image/png" href="../imgs/logo-mark.png">
+  <link rel="apple-touch-icon" href="../imgs/aidigiapps.png">
+  <link rel="stylesheet" href="../styles.css?v=3">
+  <script src="/theme.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="/"><img class="logo" src="../imgs/aidigiapps.png" alt="AiDigiApps logo"> <span class="brand-name"><span class="bn-ai">Ai</span><span class="bn-digi">Digi</span><span class="bn-apps">Apps</span></span></a>
+      <nav class="nav-links">
+        <a href="privacy.html" class="hide-sm">Privacy</a>
+        <a href="security.html" class="hide-sm">Security</a>
+        <a href="support.html">Support</a>
+        <button id="themeToggle" class="theme-toggle" type="button">☀️</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc">
+    <div class="wrap">
+      <h1>Privacy Policy — iCloudStudio</h1>
+      <p class="updated">Effective date: 15 December 2026</p>
+
+      <p>iCloudStudio (“the app”, “we”, “us”), published by AiDigiApps, is an assistant for your own cloud accounts on Amazon Web Services, Google Cloud and Microsoft Azure. It shows what is running, finds savings, and proposes changes that you review and approve. This policy explains what data the app handles and where it goes.</p>
+      <p><strong>Scope:</strong> the <strong>Mac</strong>, <strong>iPhone</strong> and <strong>Android</strong> apps and the <strong>command-line tool</strong> for Windows, macOS and Linux. They share one engine and behave the same way, except where this policy says otherwise.</p>
+
+      <div class="callout">
+        <strong>In short:</strong> iCloudStudio has <strong>no iCloudStudio server</strong>. Everything runs on your devices and talks <strong>directly</strong> to your own cloud accounts, to the AI provider whose key you add, and (on Apple devices) to your own private iCloud. We never receive your cloud data, credentials or chats. No ads, no analytics, no trackers.
+      </div>
+
+      <h2>Information the app handles</h2>
+
+      <h3>Your cloud accounts</h3>
+      <p>You connect your accounts with the cloud provider's own sign-in (AWS sign-in or your company's single sign-on, Google sign-in, Microsoft sign-in), or with access keys you create. Sign-in tokens and keys are stored in your device's secure storage — the <strong>Keychain</strong> on Apple devices, the <strong>Android Keystore</strong> on Android, and the operating system's credential store for the command-line tool — and are sent only to that cloud provider. iCloudStudio reads with least-privilege, read-only access, and it changes nothing in your accounts unless you approve the change.</p>
+      <p>What the app reads — your resources, their settings, usage metrics, costs and prices — is stored <strong>on your device</strong>, together with the changes you planned and approved and an activity log of them. It is used only to show it to you, find savings, and plan the changes you ask for.</p>
+
+      <h3>The AI assistant (bring your own key)</h3>
+      <p>The chat assistant uses your own <strong>Anthropic</strong> API key, stored in your device's secure storage and sent only to Anthropic. When you chat, your messages and the information the assistant looks up for you (for example, a list of your resources or a resource's settings) are sent <strong>directly from your device to Anthropic</strong> to produce a reply. This processing is governed by <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic's privacy policy</a> and your agreement with them. <strong>Credentials are never sent to the AI:</strong> the app removes passwords, keys, tokens and similar values (such as environment variables) before anything reaches it. The assistant can only propose changes; you approve them in the app. Chat history is stored on your device. The assistant is optional, and the rest of the app works without it.</p>
+
+      <h3>iCloud (Mac and iPhone)</h3>
+      <p>If you use the iPhone companion, the Mac app shares changes waiting for your approval, alerts and the status of the apps you deployed through <strong>your own private iCloud database</strong>, and the iPhone writes back your approve/decline decisions. Details such as change descriptions, account names and app logs are stored as encrypted fields; the short title and text of an alert are readable by iCloud so they can appear in the notification. This data is in your iCloud account, not ours, and Apple's privacy policy applies to it.</p>
+
+      <h3>Connecting your phone to your computer (optional)</h3>
+      <p><strong>Over Wi-Fi:</strong> the phone talks to the engine on your computer over your local network with encryption, and accepts only your computer's certificate, which it learns when you scan the pairing QR code. <strong>From anywhere:</strong> messages travel through message queues that the app creates in <strong>your own AWS account</strong>, encrypted by the apps before they are sent. In both cases nothing passes through an iCloudStudio server. You can unpair a phone at any time, which deletes its access and the queues it used.</p>
+
+      <h3>Device permissions</h3>
+      <ul>
+        <li><strong>Camera</strong> — only to scan the pairing QR code shown on your computer.</li>
+        <li><strong>Local network</strong> — only to reach iCloudStudio on your own computer over Wi-Fi.</li>
+        <li><strong>Face ID / Touch ID</strong> — to confirm it's you before approving a change; handled entirely by your device.</li>
+        <li><strong>Notifications</strong> — alerts about approvals and your apps' health.</li>
+        <li><strong>Files and folders (Mac)</strong> — only the folders you choose, for example an app you deploy.</li>
+      </ul>
+
+      <h3>Demo account</h3>
+      <p>The demo account is built into the app. Its sample data never leaves your device, and fixes made in it are simulated.</p>
+
+      <h3>Subscriptions</h3>
+      <p>iCloudStudio Pro is purchased and billed by <strong>Apple's In-App Purchase</strong> (and, on Android, by Google Play). We do not receive or store your payment details. Your subscription is checked on your device.</p>
+
+      <h3>Feedback and bug reports</h3>
+      <p>When you send feedback or a bug report, the app opens your own email app with the message filled in, addressed to us; nothing is sent until you send it. Diagnostics are optional and shown to you first: app and engine versions, how many accounts of each cloud are connected (no account IDs), and recent actions and errors, with secrets removed. We use what you send only to answer you and fix problems.</p>
+
+      <h3>Diagnostics and tracking</h3>
+      <p>The app contains no analytics, advertising or crash-reporting SDKs, and does not track you across apps or websites.</p>
+
+      <h2>Data sharing</h2>
+      <ul>
+        <li><strong>Your cloud providers</strong> (AWS, Google Cloud, Microsoft Azure): the app calls them with your credentials to read your accounts and, when you approve, to make changes.</li>
+        <li><strong>Anthropic</strong>: receives your chats and the information the assistant looks up, if you use the assistant.</li>
+        <li><strong>Apple</strong> (iCloud, notifications, purchases) and <strong>Google</strong> (Play purchases on Android).</li>
+        <li>We do not sell, rent or share your data with anyone else, except as required by law.</li>
+      </ul>
+
+      <h2>Data retention and deletion</h2>
+      <ul>
+        <li>Removing an account in the app deletes its stored data and credentials from the device. Deleting the app deletes all of the app's data on that device.</li>
+        <li>iCloud records are in your private iCloud database; you can delete them in iCloud settings (Manage Storage) on your device.</li>
+        <li>Resources the app created in your cloud accounts (for example, remote-connect queues or deployed apps) remain yours. The app offers to remove each of them, and you can also delete them with your cloud provider's console.</li>
+        <li>We do not hold an account or any data about you, other than emails you send us. Ask us to delete those at the address below.</li>
+      </ul>
+
+      <h2>Children</h2>
+      <p>iCloudStudio is a tool for managing cloud accounts. It is not directed to children under 13, and we do not knowingly collect personal information from them.</p>
+
+      <h2>Security</h2>
+      <p>Credentials live in your device's secure storage, network connections use TLS, and the Mac app runs in Apple's App Sandbox. See <a href="security.html">how iCloudStudio protects your accounts</a> for details.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>We may update this policy; the effective date above will change accordingly.</p>
+
+      <h2>Contact</h2>
+      <p>Questions or deletion requests: <a href="mailto:support@aidigiapps.com">support@aidigiapps.com</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div><a href="../copyright.html">© 2026 AiDigiApps</a>. All rights reserved.</div>
+      <nav class="footer-links">
+        <a href="/">AiDigiApps</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="security.html">Security</a>
+        <a href="support.html">Support</a>
+        <a href="https://x.com/AiDigiApps" target="_blank" rel="noopener">X</a>
+      </nav>
+    </div>
+  </footer>
+  <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "d8514ff4dcb14551bbe31a054683b431"}'></script><!-- End Cloudflare Web Analytics -->
+
+</body>
+</html>
