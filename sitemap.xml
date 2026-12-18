@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aidigiapps.com/</loc><lastmod>2026-09-26</lastmod></url>
+  <url><loc>https://aidigiapps.com/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://aidigiapps.com/copyright.html</loc><lastmod>2026-09-26</lastmod></url>
 
   <url><loc>https://aidigiapps.com/syncbrief/</loc><lastmod>2026-09-26</lastmod></url>
@@ -30,4 +30,9 @@
   <url><loc>https://aidigiapps.com/x-Calculator_help.html</loc><lastmod>2026-09-26</lastmod></url>
   <url><loc>https://aidigiapps.com/x-Calculator/Privacy_Policy.html</loc><lastmod>2026-09-26</lastmod></url>
   <url><loc>https://aidigiapps.com/x-Calculator/Terms_Use.html</loc><lastmod>2026-09-26</lastmod></url>
+
+  <url><loc>https://aidigiapps.com/icloudstudio/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://aidigiapps.com/icloudstudio/privacy.html</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://aidigiapps.com/icloudstudio/security.html</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://aidigiapps.com/icloudstudio/support.html</loc><lastmod>2026-12-15</lastmod></url>
 </urlset>
