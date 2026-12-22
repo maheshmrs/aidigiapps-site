@@ -36,7 +36,7 @@
   <main class="doc">
     <div class="wrap">
       <h1>Privacy Policy — iCloudStudio</h1>
-      <p class="updated">Effective date: 15 December 2026</p>
+      <p class="updated">Effective date: 15 December 2026 · Last updated: 22 December 2026</p>
 
       <p>iCloudStudio (“the app”, “we”, “us”), published by AiDigiApps, is an assistant for your own cloud accounts on Amazon Web Services, Google Cloud and Microsoft Azure. It shows what is running, finds savings, and proposes changes that you review and approve. This policy explains what data the app handles and where it goes.</p>
       <p><strong>Scope:</strong> the <strong>Mac</strong>, <strong>iPhone</strong> and <strong>Android</strong> apps and the <strong>command-line tool</strong> for Windows, macOS and Linux. They share one engine and behave the same way, except where this policy says otherwise.</p>
@@ -51,8 +51,14 @@
       <p>You connect your accounts with the cloud provider's own sign-in (AWS sign-in or your company's single sign-on, Google sign-in, Microsoft sign-in), or with access keys you create. Sign-in tokens and keys are stored in your device's secure storage — the <strong>Keychain</strong> on Apple devices, the <strong>Android Keystore</strong> on Android, and the operating system's credential store for the command-line tool — and are sent only to that cloud provider. iCloudStudio reads with least-privilege, read-only access, and it changes nothing in your accounts unless you approve the change.</p>
       <p>What the app reads — your resources, their settings, usage metrics, costs and prices — is stored <strong>on your device</strong>, together with the changes you planned and approved and an activity log of them. It is used only to show it to you, find savings, and plan the changes you ask for.</p>
 
+      <h3>Google user data</h3>
+      <p>When you connect Google Cloud with "Sign in with Google", iCloudStudio asks Google for read-only access to your Google Cloud projects and resources. It asks for full access separately, only when you start a change, and keeps that access in memory for 15 minutes. The app uses this access only to show your resources, spend and savings, and to carry out changes you approve. Your sign-in is stored in your device's keychain and is sent only to Google. Removing the account in the app deletes it. We do not run a server that receives your Google data, and we never sell it or use it for advertising. If you use the optional AI features with your own Anthropic API key, the Google Cloud details needed to answer you are sent from your device to Anthropic. iCloudStudio's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
       <h3>The AI assistant (bring your own key)</h3>
       <p>The chat assistant uses your own <strong>Anthropic</strong> API key, stored in your device's secure storage and sent only to Anthropic. When you chat, your messages and the information the assistant looks up for you (for example, a list of your resources or a resource's settings) are sent <strong>directly from your device to Anthropic</strong> to produce a reply. This processing is governed by <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic's privacy policy</a> and your agreement with them. <strong>Credentials are never sent to the AI:</strong> the app removes passwords, keys, tokens and similar values (such as environment variables) before anything reaches it. The assistant can only propose changes; you approve them in the app. Chat history is stored on your device. The assistant is optional, and the rest of the app works without it.</p>
+
+      <h3>Drawings and descriptions</h3>
+      <p>If you ask iCloudStudio to plan a setup from a picture or a description, that picture or text is sent from your device to Anthropic with your own API key. It is sent as it is, so leave out passwords and private details. iCloudStudio does not keep the picture.</p>
 
       <h3>iCloud (Mac and iPhone)</h3>
       <p>If you use the iPhone companion, the Mac app shares changes waiting for your approval, alerts and the status of the apps you deployed through <strong>your own private iCloud database</strong>, and the iPhone writes back your approve/decline decisions. Details such as change descriptions, account names and app logs are stored as encrypted fields; the short title and text of an alert are readable by iCloud so they can appear in the notification. This data is in your iCloud account, not ours, and Apple's privacy policy applies to it.</p>
